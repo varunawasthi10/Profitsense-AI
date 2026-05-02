@@ -22,6 +22,7 @@ interface Signal {
     suggested_qty: number;
     confidence: number;
     time_horizon?: string;
+    asset_class?: string;
   };
   technical_indicators?: {
     rsi_14: number;

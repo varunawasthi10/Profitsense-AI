@@ -99,149 +99,15 @@
     "timestamp": "2026-04-23T22:04:45.922138"
   },
   {
-    "id": "1c008255-ce8f-40f3-b174-6c28fd514839",
-    "admin_id": "262b4bf3-b88d-478c-921f-bb112b34a066",
-    "action_type": "admin_login",
-    "target_type": "session",
-    "target_id": "262b4bf3-b88d-478c-921f-bb112b34a066",
-    "before_state": null,
-    "after_state": null,
-    "ip_address": "127.0.0.1",
-    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-    "timestamp": "2026-04-25T23:35:48.673009"
-  },
-  {
-    "id": "b794d4a7-bb4a-452b-8453-2315dc4e6c93",
-    "admin_id": "262b4bf3-b88d-478c-921f-bb112b34a066",
-    "action_type": "user_deleted",
+    "id": "7a4e0737-94eb-48ea-ab68-38912ddb82e1",
+    "admin_id": "system",
+    "action_type": "user_registered",
     "target_type": "user",
-    "target_id": "ae0ab0ee-a629-4ebd-8122-75498e923f89",
-    "before_state": {
-      "email": "testuser@etmind.ai"
-    },
-    "after_state": null,
-    "ip_address": "127.0.0.1",
-    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-    "timestamp": "2026-04-25T23:36:55.047744"
-  },
-  {
-    "id": "5dc44cba-e81e-4c1e-bd5b-d09eb11a4bb8",
-    "admin_id": "262b4bf3-b88d-478c-921f-bb112b34a066",
-    "action_type": "logout",
-    "target_type": "session",
-    "target_id": "262b4bf3-b88d-478c-921f-bb112b34a066",
+    "target_id": "204e12d0-56c0-4bc9-a35c-1c6b732cadc2",
     "before_state": null,
     "after_state": null,
     "ip_address": "127.0.0.1",
-    "user_agent": "",
-    "timestamp": "2026-04-25T23:39:19.965909"
-  },
-  {
-    "id": "d58d000c-c86a-40f2-bbb8-aedb842fa4b8",
-    "admin_id": "262b4bf3-b88d-478c-921f-bb112b34a066",
-    "action_type": "admin_login",
-    "target_type": "session",
-    "target_id": "262b4bf3-b88d-478c-921f-bb112b34a066",
-    "before_state": null,
-    "after_state": null,
-    "ip_address": "127.0.0.1",
-    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-    "timestamp": "2026-04-25T23:43:55.203755"
-  },
-  {
-    "id": "a62329e7-c210-490e-802b-2900bbff38f2",
-    "admin_id": "262b4bf3-b88d-478c-921f-bb112b34a066",
-    "action_type": "logout",
-    "target_type": "session",
-    "target_id": "262b4bf3-b88d-478c-921f-bb112b34a066",
-    "before_state": null,
-    "after_state": null,
-    "ip_address": "127.0.0.1",
-    "user_agent": "",
-    "timestamp": "2026-04-25T23:52:59.233000"
-  },
-  {
-    "id": "452c0b13-9777-4f36-80f0-f07c51be979b",
-    "admin_id": "e0278fc5-c72b-404b-856a-f5d616e4fb59",
-    "action_type": "logout",
-    "target_type": "session",
-    "target_id": "e0278fc5-c72b-404b-856a-f5d616e4fb59",
-    "before_state": null,
-    "after_state": null,
-    "ip_address": "127.0.0.1",
-    "user_agent": "",
-    "timestamp": "2026-04-26T01:50:45.980110"
-  },
-  {
-    "id": "6d75e64f-7742-4e64-8bd4-7b9de5702f8c",
-    "admin_id": "262b4bf3-b88d-478c-921f-bb112b34a066",
-    "action_type": "admin_login",
-    "target_type": "session",
-    "target_id": "262b4bf3-b88d-478c-921f-bb112b34a066",
-    "before_state": null,
-    "after_state": null,
-    "ip_address": "127.0.0.1",
-    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-    "timestamp": "2026-04-26T09:39:45.584228"
-  },
-  {
-    "id": "d0c8f718-31f2-4860-8c54-deff73cf50c6",
-    "admin_id": "e0278fc5-c72b-404b-856a-f5d616e4fb59",
-    "action_type": "logout",
-    "target_type": "session",
-    "target_id": "e0278fc5-c72b-404b-856a-f5d616e4fb59",
-    "before_state": null,
-    "after_state": null,
-    "ip_address": "127.0.0.1",
-    "user_agent": "",
-    "timestamp": "2026-04-26T09:47:56.441377"
-  },
-  {
-    "id": "c05bc760-2e94-448a-bd21-3f127a763e1a",
-    "admin_id": "e0278fc5-c72b-404b-856a-f5d616e4fb59",
-    "action_type": "logout",
-    "target_type": "session",
-    "target_id": "e0278fc5-c72b-404b-856a-f5d616e4fb59",
-    "before_state": null,
-    "after_state": null,
-    "ip_address": "127.0.0.1",
-    "user_agent": "",
-    "timestamp": "2026-04-26T09:47:56.442177"
-  },
-  {
-    "id": "09c1b7ab-8671-4f2d-945b-2b2e11d0dae9",
-    "admin_id": "e0278fc5-c72b-404b-856a-f5d616e4fb59",
-    "action_type": "logout",
-    "target_type": "session",
-    "target_id": "e0278fc5-c72b-404b-856a-f5d616e4fb59",
-    "before_state": null,
-    "after_state": null,
-    "ip_address": "127.0.0.1",
-    "user_agent": "",
-    "timestamp": "2026-04-26T09:48:14.844104"
-  },
-  {
-    "id": "71cd6f26-0596-4478-a462-0d69180ef0bb",
-    "admin_id": "e0278fc5-c72b-404b-856a-f5d616e4fb59",
-    "action_type": "logout",
-    "target_type": "session",
-    "target_id": "e0278fc5-c72b-404b-856a-f5d616e4fb59",
-    "before_state": null,
-    "after_state": null,
-    "ip_address": "127.0.0.1",
-    "user_agent": "",
-    "timestamp": "2026-04-26T09:53:27.039245"
-  },
-  {
-    "id": "35a3c6bc-6780-467d-9f54-c140d60dc432",
-    "admin_id": "262b4bf3-b88d-478c-921f-bb112b34a066",
-    "action_type": "admin_login",
-    "target_type": "session",
-    "target_id": "262b4bf3-b88d-478c-921f-bb112b34a066",
-    "before_state": null,
-    "after_state": null,
-    "ip_address": "127.0.0.1",
-    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-    "timestamp": "2026-04-26T09:54:11.361914"
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+    "timestamp": "2026-04-25T23:41:53.432139"
   }
 ]

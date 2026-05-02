@@ -46,5 +46,21 @@
     "created_at": "2026-04-23T07:20:38.049692",
     "updated_at": "2026-04-26T09:55:50.023731",
     "deleted_at": null
+  },
+  {
+    "id": "204e12d0-56c0-4bc9-a35c-1c6b732cadc2",
+    "email": "varunawasthi10@gmail.com",
+    "name": "Varun Awasthi",
+    "password_hash": "c3d90e01a018970f184c5f83e08d9aed$e5386b766726109b41973f69cbaea6238f4637010fa50d8e1b814c5dfac5792e",
+    "role": "user",
+    "status": "pending_kyc",
+    "dob": "2006-06-10",
+    "terms_accepted_at": "2026-04-25T23:41:53.385289",
+    "email_verified_at": null,
+    "totp_enabled": false,
+    "failed_login_attempts": 0,
+    "created_at": "2026-04-25T23:41:53.385341",
+    "updated_at": "2026-04-25T23:42:44.428997",
+    "deleted_at": null
   }
 ]

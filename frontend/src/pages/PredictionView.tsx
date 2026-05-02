@@ -113,7 +113,6 @@ export const PredictionView: React.FC = () => {
         const bbStd = Math.sqrt(bbSlice.reduce((a: number, b: number) => a + (b - bbMean) ** 2, 0) / bbPeriod);
         const bbUpper = bbMean + 2 * bbStd;
         const bbLower = bbMean - 2 * bbStd;
-        const bbWidth = (bbUpper - bbLower) / bbMean; // normalized band width
 
         // 5. Composite bull/bear score
         let bullScore = 0;
